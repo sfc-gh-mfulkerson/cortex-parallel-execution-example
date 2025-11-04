@@ -18,9 +18,6 @@ This project contains a single notebook that demonstrates an end-to-end AI summa
    - Display metrics and interactive views
    - Demonstrate batch/partition/async execution patterns
 
-## Alternative: Run as Streamlit in Snowflake
-- Copy the cell contents into a Snowsight Streamlit app (or a Python script) if you prefer an app view. The code uses `get_active_session()` to work within Snowflake-managed sessions.
-
 ## Notes
 - The examples use healthcare payer call scenarios for realism; adapt the pattern to your own transcripts (claims notes, tickets, sales calls, etc.).
 - For local execution outside Snowflake, you would need to initialize a Snowpark `Session` explicitly and configure credentials; the notebook is optimized for Snowflake-hosted execution.
